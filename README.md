@@ -10,6 +10,7 @@ Simple Java project to manage users, clubs, courts, and reservations from the co
 - `src/`: Java source code
 - `bin/`: compiled classes (not uploaded to GitHub)
 - `.gitignore`: files to ignore
+- `README.es.md`: documentation in spanish
 - `README.md`: documentation
 
 ## Compilation and Execution

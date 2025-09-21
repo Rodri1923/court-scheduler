@@ -10,7 +10,8 @@ Proyecto simple en Java para gestionar usuarios, clubes, canchas y reservas desd
 - `src/`: código fuente en Java
 - `bin/`: clases compiladas (no se suben a GitHub)
 - `.gitignore`: archivos a ignorar
-- `README.md`: documentación
+- `README.es.md`: documentación
+- `README.md`: documentación en ingles
 
 ## Compilación y ejecución
 1. Crear carpeta de clases compiladas:
