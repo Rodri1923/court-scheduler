@@ -1,33 +1,39 @@
-# Sistema de Reservas de Canchas (Consola)
+# 🎾 Sistema de Reservas de Canchas (Consola)
 
-Proyecto simple en Java para gestionar usuarios, clubes, canchas y reservas desde consola.
+🌍 **[English](README.md) · [Español](README.es.md)**
 
-## Requisitos
-- JDK 17 o superior
-- Terminal en macOS, Linux o Windows
+> Aplicación de consola en Java para gestionar usuarios, clubes, canchas y reservas, con validación de solapamientos.
 
-## Estructura
-- `src/`: código fuente en Java
-- `bin/`: clases compiladas (no se suben a GitHub)
-- `.gitignore`: archivos a ignorar
-- `README.es.md`: documentación
-- `README.md`: documentación en ingles
+## 📋 Descripción
+Proyecto académico en Java para practicar diseño OOP: modelar usuarios, clubes y canchas, y aplicar reglas de negocio — ninguna reserva puede solaparse con otra en la misma cancha.
 
-## Compilación y ejecución
-1. Crear carpeta de clases compiladas:
-   mkdir -p bin
-2. Compilar todas las clases:
-   javac -d bin src/*.java
-3. Ejecutar el programa:
-   java -cp bin Main
-
-## Funcionamiento
+## 🚀 Funcionalidades
 - Crear usuarios y clubes
-- Crear canchas asociadas a clubes
-- Registrar reservas evitando solapamientos
-- Listar reservas en consola
+- Crear canchas asociadas a un club
+- Registrar reservas con validación automática de solapamientos
+- Listar reservas desde la consola
 
-## Notas adicionales
-- Los archivos `.class` se generan en la carpeta `bin/` para mantener limpio el proyecto.
-- Se recomienda usar VS Code con extensión de Java para facilitar la edición y compilación.
-- La validación de reservas asegura que no se puedan crear reservas solapadas en la misma cancha.
+## 🧱 Stack técnico
+- Java (JDK 17+)
+
+## 📁 Estructura del proyecto
+```
+src/
+  Main.java
+  Usuario.java
+  Club.java
+  Cancha.java
+  Reserva.java
+  SistemaReservas.java
+```
+
+## ▶️ Cómo ejecutar
+```bash
+mkdir -p bin
+javac -d bin src/*.java
+java -cp bin Main
+```
+
+## 👤 Autor
+**Rodrigo Navone**
+[GitHub](https://github.com/Rodri1923) · [LinkedIn](https://www.linkedin.com/in/rodrigonavone)
