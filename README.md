@@ -1,5 +1,7 @@
 # 🎾 Court Reservation System (Console)
 
+[![CI](https://github.com/Rodri1923/court-scheduler/actions/workflows/ci.yml/badge.svg)](https://github.com/Rodri1923/court-scheduler/actions/workflows/ci.yml)
+
 🌍 **[English](README.md) · [Español](README.es.md)**
 
 > Java console application to manage users, clubs, courts, and reservations, with overlap validation.
