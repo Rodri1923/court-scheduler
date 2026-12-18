@@ -1,5 +1,7 @@
 # 🎾 Sistema de Reservas de Canchas (Consola)
 
+[![CI](https://github.com/Rodri1923/court-scheduler/actions/workflows/ci.yml/badge.svg)](https://github.com/Rodri1923/court-scheduler/actions/workflows/ci.yml)
+
 🌍 **[English](README.md) · [Español](README.es.md)**
 
 > Aplicación de consola en Java para gestionar usuarios, clubes, canchas y reservas, con validación de solapamientos.
